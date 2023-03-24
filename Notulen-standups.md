@@ -1,0 +1,1 @@
+Hier zijn de notulen voor onze standups
