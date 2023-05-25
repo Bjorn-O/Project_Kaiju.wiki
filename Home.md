@@ -14,7 +14,7 @@ Welcome to the Project_Kaiju Wiki!
 
 
 ***
-### Links
+## Links
 Hier vind je de links naar onze documentatie
 * [Notulen](https://github.com/Bjorn-O/Project_Kaiju/wiki/Notulen)
 * [Agile planning](https://github.com/Bjorn-O/Project_Kaiju/wiki/Agile-Planning)
