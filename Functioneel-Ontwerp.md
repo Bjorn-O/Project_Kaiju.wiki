@@ -10,6 +10,10 @@ Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-s
 
 Het doel van het spel is om aan het eind van het level te komen. In hun weg worden ze gestopt door tentakels en anderen obstakels. De speler vaart tegen de klok met een kleine levens meter die de speler hoog moet houden met snelle reacties en snellere keuzes. 
 
+## Interacties
+
+Interacties met de tentacles is door het geweer, en wordt hieronder uitgelegd.
+
 ```mermaid
 flowchart TD;
       idStart(( ))-->idAttack(Tentacle starts attack);
