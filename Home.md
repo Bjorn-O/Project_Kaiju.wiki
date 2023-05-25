@@ -1,6 +1,6 @@
 Welcome to the Project_Kaiju Wiki!
 
-## Team:
+## Team
 * Bjorn Oudkerk [Lead Dev/Scrum Master]
 * Jaimy Koster 
 * Riley van Suijdam
