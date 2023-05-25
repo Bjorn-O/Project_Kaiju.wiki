@@ -266,3 +266,33 @@ Ray: Niet aanwezig
 Riley: Niet aanwezig
 
 Tijn: Environment modellen
+
+------------------------------------------------------------
+# Sprint review notules
+------------------------------------------------------------
+## Sprint review 1 feedback:
+
+* Geen voorbeeld van gameplay zelf, geen haalbaarheidsanalyse.
+* Voorwaarden voor het winnen/verliezen duidelijk maken.
+* Zien we ook andere spelers?
+* Nagedacht over hoe haalbaar het is?
+* Uitbreiding voor artstyle?
+* Kan je de boot goed herkennen?
+* Mission briefing erbij.
+* Bootselectie mogelijk
+* Andere schepen in environment (niet bestuurbaar).
+------------------------------------------------------------
+## Sprint review 2 feedback:
+
+Goed:
+* Duidelijk verhaal.
+* Artists presenteren art.
+
+Feedback:
+* Per artist assets laten zien.
+* GIFs voor animaties in presentatie.
+* Beeld van aparte mechanics die niet in de build zitten.
+* Dingen die niet af zijn ook laten zien (evt. prototype met Unity assets, alle art assets laten zien).
+* Meer in de presentatie zetten qua plaatjes.
+
+Afspraak gemaaktL Voor eind volgende week e-mail sturen naar klant.
