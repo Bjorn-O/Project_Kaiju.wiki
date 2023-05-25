@@ -5,3 +5,7 @@ Project Kaiju, nu titelt Zeebeest, begon als een 3-speler co-op PVE spel waar je
 ## Pivot concept
 
 Nu is Zeebeest een single-player, on-rail shooter. De speler bemand een turret-stijl geweer aan de tip van een kleine boot, klein genoeg om door de kleine havens te varen waar de oktopus aanvalt. In een donkere atmosfeer vecht je met het monster groter dan leven, maak je geen zorgen, de boot houdt zijn koers.
+
+## Gameplay en Doel
+
+Het doel van het spel is om aan het eind van het level te komen. In hun weg worden ze gestopt door tentakels en anderen obstakels. De speler vaart tegen de klok met een kleine levens meter die de speler hoog moet houden met snelle reacties en snellere keuzes. 
