@@ -6,7 +6,6 @@ Welcome to the Project_Kaiju Wiki!
 * Riley van Suijdam
 * Jori Kos
 
-***
 
 * Tijn Kroon [Lead Art]
 * Luc de Wolf [Product Owner]
