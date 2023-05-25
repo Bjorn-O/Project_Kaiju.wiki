@@ -1,4 +1,4 @@
-# Team04 - Pipeline Document
+#Pipeline Document
 
 ## Pre-Productie
 
