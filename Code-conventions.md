@@ -15,7 +15,7 @@
 •	“On” prefix for events and actions.
 
 ## Best practices
-•	Use access level modifiers (e.g., private, public).
+•	Always use access level modifiers (e.g., private, public).
 
 •	Use single declaration per line.
 
@@ -27,7 +27,9 @@
 
 •	Use proper brace style: braces on their own line.
 
-•	Always use braces even for single-line code blocks.
+•       Use Single-Line if-statements where possible
+
+•       Avoid nesting with returns
 
 •	Be cautious with public fields, prefer properties.
 
