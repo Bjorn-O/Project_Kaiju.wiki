@@ -7,8 +7,9 @@
 ------------------------------------------------------------
 
 ### 24-03-2023
+### Standup:
 
-### Wat ideeën voor specifieke dingen in de game besproken.
+Algemeen: Wat ideeën voor specifieke dingen in de game bespreken.
 
 Bjorn: Afwezig.
 
@@ -27,8 +28,7 @@ Riley: Notulen in github, boot besturen.
 Tijn: Style guide maken.
 
 
-### Stand down
-
+### Stand down:
 
 Bjorn: Afwezig.
 
@@ -48,9 +48,10 @@ Tijn: Style guide gewerkt, grotendeels af.
 
 
 -----------------------------------------------------------------------
-## 27-03-2023
+### 27-03-2023
+### Standup:
 
-Todo's voor sprint 1 gemaakt.
+Algemeen: Todo's voor sprint 1 maken.
 
 Bjorn: Extra todo's, monster design, onderzoek netwerken in Unity.
 
@@ -89,9 +90,10 @@ Riley: Afwezig gebroken been.
 Tijn: 
 
 -----------------------------------------------------------------------
-## 05-04-2023
+### 05-04-2023
+### Standup:
 
-### Morgen sprintreview, voorbereidingen presentatie.
+Algemeen: Morgen sprintreview, voorbereidingen presentatie.
 
 
 Bjorn: Integraten voor presentatie, server bugs.
@@ -112,9 +114,9 @@ Tijn: Presentatie
 
 
 
-### Stand down
+### Stand down:
 
-Bjorn:
+Bjorn: Integratie mee bezig geweest
 
 Jaimy: Ship movement
 
@@ -136,17 +138,17 @@ Tijn: Presentatie
 
 
 -----------------------------------------------------------------------
-## 12-04-2023
+### 12-04-2023
+### Standup:
 
-
-Gezamenlijk aan Userstories werken, sprint opzetten
-
+Algemeen: Gezamenlijk aan Userstories werken, sprint opzetten.
 
 
 -----------------------------------------------------------------------
-## 13-04-2023
+### 13-04-2023
+### Standup:
 
-Todo's schrijven
+Algemeen: Todo's schrijven
 
 Bjorn: Trello opschonen en servercode afmaken
 
@@ -165,8 +167,7 @@ Riley: Limited ammo.
 Tijn: Project te fixen op Mac, 
 
 
-# Stand down
-
+### Stand down:
 
 Bjorn: Networking afgemaakt.
 
@@ -184,12 +185,11 @@ Riley: Health en ammo feature, damage function en reload function.
 
 Tijn: Main scene gemaakt, environment gemaakt.
 
-
-
 -----------------------------------------------------------------------
-## 14-04-2023
+### 14-04-2023
+### Standup:
 
-Coders code review doen.
+Algemeen: Coders code review doen.
 
 Bjorn: Code review.
 
@@ -207,10 +207,9 @@ Riley: Code review.
 
 Tijn: Terrain in scene maken.
 
-
-
 -----------------------------------------------------------------------
-## 17-04-2023
+### 17-04-2023
+### Standup:
 
 Bjorn: Server backend voor gun.
 
@@ -228,11 +227,9 @@ Riley: Health en ammo
 
 Tijn: Omgeving.
 
-
-
 -----------------------------------------------------------------------
-## 18-04-2023
-
+### 18-04-2023
+### Standup:
 
 Bjorn: Niet aanwezig
 
@@ -250,11 +247,9 @@ Riley: Niet aanwezig
 
 Tijn: Niet aanwezig
 
-
-
 -----------------------------------------------------------------------
-## 19-04-2023
-
+### 19-04-2023
+### Standup:
 
 Bjorn: Ziek
 
