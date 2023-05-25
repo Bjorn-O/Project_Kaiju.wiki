@@ -1,5 +1,11 @@
 # Hier zijn de notulen voor onze standups
 
+------------------------------------------------------------
+
+# Sprint 1
+
+------------------------------------------------------------
+
 ### 24-03-2023
 
 ### Wat ideeën voor specifieke dingen in de game besproken.
@@ -78,14 +84,14 @@ Luc:
 
 Ray: 
 
-Riley: Afwezig.
+Riley: Afwezig gebroken been.
 
 Tijn: 
 
 -----------------------------------------------------------------------
 ## 05-04-2023
 
-Morgen sprintreview, voorbereidingen presentatie.
+### Morgen sprintreview, voorbereidingen presentatie.
 
 
 Bjorn: Integraten voor presentatie, server bugs.
@@ -109,6 +115,7 @@ Tijn: Presentatie
 ### Stand down
 
 Bjorn:
+
 Jaimy: Ship movement
 
 Jori: Gun verbeterd
@@ -123,8 +130,9 @@ Riley: Ziek
 
 Tijn: Presentatie
 
-Sprint 2
+-----------------------------------------------------------------------
 
+# Sprint 2
 
 
 -----------------------------------------------------------------------
