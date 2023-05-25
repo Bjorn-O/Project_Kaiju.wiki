@@ -6,12 +6,16 @@ Welcome to the Project_Kaiju Wiki!
 * Riley van Suijdam
 * Jori Kos
 
+***
+
 * Tijn Kroon [Lead Art]
 * Luc de Wolf [Product Owner]
 * Lucas Carver
 * Raymond Meijer
 
-##
+
+***
+### Links
 Hier vind je de links naar onze documentatie
 * [Notulen](https://github.com/Bjorn-O/Project_Kaiju/wiki/Notulen)
 * [Agile planning](https://github.com/Bjorn-O/Project_Kaiju/wiki/Agile-Planning)
