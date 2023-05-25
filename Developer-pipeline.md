@@ -18,6 +18,9 @@
 
 
 ## Github
+
+![Gitflow](https://buddy.works/blog/images/gitflow.png)
+
 •	Als er aan een To-Do gewerkt gaat worden, wordt er een aparte branch voor aangemaakt.
 
 •	De feature branch mag alleen gemerged worden door een pull request te maken naar develop en daar word hij gecontrolleerd door de lead-dev of hij voldoet aan de code convention
