@@ -25,7 +25,7 @@ Via een editor button met een enum drop-down kan je een Waypoint naar keuzen kie
 
 ## [Bezier Path: Bjorn]
 
-###UpdatePath
+### UpdatePath
 
 UpdatePath zet de posities van start, eind, en de amplifier geeft aan hoe sterk de curve moet zijn. De hoger de amplifier, de verder de curve handles van de basis punten worden geduwd. Dit is nodig als je waypoints op lange afstanden staan. 
 
