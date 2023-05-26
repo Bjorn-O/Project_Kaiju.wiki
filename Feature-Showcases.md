@@ -1,3 +1,44 @@
+## [WaypointManager: Bjorn] 
+
+### Summary
+
+Dit is voornaamelijk een script dat helpte met de workflow van een Waypoint gebaseerd level, en als een toegang tot de Waypoints via een Singleton. Hier introduceer ik wat van de helper functions die ik in editor uit kon voeren via custom buttons. 
+
+### PathGizmo
+
+Via de OnDrawGizmos function had ik een manier om mijn Bezier Curves visueel te representeren in de editor. Dit maakte het extreem makkelijk om levels te editten en te fine tunen omdat het mij de exacte locaties geeft waar de Rail Follower naar toe zal gaan.
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/2dc63aa3-6334-4701-956d-4946d7fb8b83)
+
+### GetWaypoint
+
+Een simpel Getter function die, via overload, dynamic wordt gemaakt!
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/2f3c8f09-788a-4139-975c-0de4c9a93e51)
+
+### SpawnWaypoint
+
+Via een editor button met een enum drop-down kan je een Waypoint naar keuzen kiezen. Zet de Waypoint op in de List, met een parent, en als de destinatie van de vorige waypoint in de lijst via SetWaypointPaths. 
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/c5312555-efde-4215-9d65-d12b0a7bd866)
+
+
+## [Bezier Path: Bjorn]
+
+###UpdatePath
+
+UpdatePath zet de posities van start, eind, en de amplifier geeft aan hoe sterk de curve moet zijn. De hoger de amplifier, de verder de curve handles van de basis punten worden geduwd. Dit is nodig als je waypoints op lange afstanden staan. 
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/db6937d6-7732-46ff-ae36-a3017b00782f)
+
+
+### ReturnCalculatedPosition
+
+Een Bezier curve is een wiskundig gegenereerd curve die punt A en B verbindt met een smooth curve inplaats van een static lijn. Deze curve is door de formule hieronder gegenereerd!
+             
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/eec47001-f35a-4f11-a54b-521498f98e86)
+                              
+
 ## [EnemyWave: Jaimy]
 
 ### SpawnFirstWave
