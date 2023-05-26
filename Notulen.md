@@ -296,3 +296,17 @@ Feedback:
 * Meer in de presentatie zetten qua plaatjes.
 
 Afspraak gemaaktL Voor eind volgende week e-mail sturen naar klant.
+------------------------------------------------------------
+## Sprint review 3 feedback:
+
+Goed:
+* Goede presentatie, assets goed laten zien.
+
+Feedback:
+* Game is niet heel interactief.
+* Omgeving kwam niet erg terug in de video.
+* Het was geen FRISC-motorboot
+* Eerste/tweede scenario niet erin.
+* Weinig mechanics erbij vergeleken laatste sprint.
+* Veel assets in presentatie, weinig in environment assets zichtbaar.
+* Spel is heel eenvoudig.
