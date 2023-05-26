@@ -22,3 +22,4 @@ Hier vind je de links naar onze documentatie
 * [Developer pipeline](https://github.com/Bjorn-O/Project_Kaiju/wiki/Developer-pipeline)
 * [Definition of done](https://github.com/Bjorn-O/Project_Kaiju/wiki/definition-of-done)
 * [Code conventions](https://github.com/Bjorn-O/Project_Kaiju/wiki/Code-conventions)
+* [User test](https://github.com/Bjorn-O/Project_Kaiju/wiki/User-test)
