@@ -1,6 +1,7 @@
-// Here are the layouts
+// Here ìs the layouts
 
 # Function
+### [Author: Developer]
 
 Code explanation
 
