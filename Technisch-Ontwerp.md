@@ -4,6 +4,8 @@ Waypoints worden verzameld in de Waypoint Manager Singleton, en worden vervolgen
 
 ![Een gif van hoe het waypoint systeem werkt](https://cdn.discordapp.com/attachments/1090535677290086440/1106490616780685322/Animation.gif)
 
-Hier is een visueel vorbeeld hoe een Bezier Curve werkt in een wiskundige manier.
+Hier is een visueel voorbeeld hoe een Bezier Curve werkt in een wiskundige manier.
 
 ![Bezier path wiskunde](https://upload.wikimedia.org/wikipedia/commons/d/db/B%C3%A9zier_3_big.gif)
+
+Lijnen worden getrokken, allemaal met dezelfde positite tussen A en B gerepresenteerd door t die tussen 0.0 en 1.0 staat.
