@@ -22,6 +22,7 @@ Via een editor button met een enum drop-down kan je een Waypoint naar keuzen kie
 
 ![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/c5312555-efde-4215-9d65-d12b0a7bd866)
 
+***
 
 ## [Bezier Path: Bjorn]
 
@@ -37,7 +38,25 @@ UpdatePath zet de posities van start, eind, en de amplifier geeft aan hoe sterk 
 Een Bezier curve is een wiskundig gegenereerd curve die punt A en B verbindt met een smooth curve inplaats van een static lijn. Deze curve is door de formule hieronder gegenereerd!
              
 ![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/eec47001-f35a-4f11-a54b-521498f98e86)
-                              
+
+***
+
+## [RailMovement: Bjorn]                               
+
+### Update Waypoint
+
+Een async functie die der voor zorgt dat niet alleen de waypoint wordt geupdate, maar dat de RailMovement ook instructies uitvoert specefiek van wat voor waypoint hij bij aankomt. Hiervoor gebruik ik inheritance en locale switch case variabelen om te specefieke functies te berijken die anders out of scope zijn. Deze is Async zodat ik Tasks kan gebruiken, en kan wachten tot die worden afgerond zoals bij de waitpoints. 
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/a20838b9-4d04-4f69-afc3-a4a2ea65c190)
+
+### Update (Position)
+
+In mijn Update functie heb ik nesting zo veel mogelijk geprobeerd te voorkomen, dus begin met een return statement als _continue false is. Daarna doe ik een paar checks om te zorgen dat ik geen null references krijg, of dat het schip buiten de scope van de waypoint gaat met _currentProgress. Door de afstand te calculeren tussen Bezier steps kan ik de speed daar door delen, zodat de snelheid gelijk is vrij van de afstand (niet-functioneel) Uiteindelijk check ik of ik een nieuwe waypoint kan updaten. 
+
+![image](https://github.com/Bjorn-O/Project_Kaiju/assets/54799110/a14de8a2-52fc-4069-9b37-9432eab0c2e3)
+
+
+***
 
 ## [EnemyWave: Jaimy]
 
@@ -64,7 +83,6 @@ Via deze functie kan de script detecteren of een enemy neer gehaald is en kan de
 
 Zodra de enemycount 0 is zet ie de wave op inactive en gaat ie naar de volgende wave index. en als de currentwave index lager is dan het aantal waves in de wave manager object gaat ie de nieuwe wave starten en speelt ie weer de SpawnWave coroutine weer af. maar het de laatste wave is dan invoket hij de onLastWaveCompleted event die weer makkelijk door een andere script gebruikt kan worden.
 
-***
 ## [MonsterTotalHealth: Jaimy]
 
 ### Start
