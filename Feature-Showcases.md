@@ -1,7 +1,7 @@
 // Here ìs the layouts
+## [Author: Developer]
 
-# Function
-### [Author: Developer]
+### Function
 
 Code explanation
 
