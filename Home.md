@@ -4,7 +4,7 @@ Welcome to the Project_Kaiju Wiki!
 * Bjorn Oudkerk [Lead Dev/Scrum Master]
 * Jaimy Koster 
 * Riley van Suijdam
-* Jori Kos
+* Jori Kos [Notulist]
 
 
 * Tijn Kroon [Lead Art]
