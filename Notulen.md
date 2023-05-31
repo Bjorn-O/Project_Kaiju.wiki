@@ -295,7 +295,7 @@ Feedback:
 * Dingen die niet af zijn ook laten zien (evt. prototype met Unity assets, alle art assets laten zien).
 * Meer in de presentatie zetten qua plaatjes.
 
-Afspraak gemaaktL Voor eind volgende week e-mail sturen naar klant.
+Afspraak gemaakt voor eind volgende week e-mail sturen naar klant.
 ------------------------------------------------------------
 ## Sprint review 3 feedback:
 
